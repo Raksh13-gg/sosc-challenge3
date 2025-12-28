@@ -2,7 +2,7 @@ from typing import Dict, Any, List
 import chromadb
 import httpx
 
-from config import CHROMA_DIR, CHROMA_COLLECTION_NAME, GROQ_API_KEY, LLM_MODEL
+from .config import CHROMA_DIR, CHROMA_COLLECTION_NAME, GROQ_API_KEY, LLM_MODEL
 
 
 class RAGPipeline:

@@ -4,7 +4,7 @@ import hashlib
 from pathlib import Path
 from typing import Dict, Any
 
-from config import CACHE_FILE
+from .config import CACHE_FILE
 
 
 class CacheManager:

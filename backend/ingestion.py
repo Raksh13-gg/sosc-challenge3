@@ -11,7 +11,7 @@ from docling.document_converter import DocumentConverter
 from langchain_text_splitters import RecursiveCharacterTextSplitter
 import chromadb
 
-from config import PDF_PATH, MARKDOWN_DIR, MARKDOWN_FILE, CHROMA_DIR, CHROMA_COLLECTION_NAME
+from .config import PDF_PATH, MARKDOWN_DIR, MARKDOWN_FILE, CHROMA_DIR, CHROMA_COLLECTION_NAME
 
 
 def pdf_to_markdown(pdf_path: Path, markdown_path: Path) -> str:

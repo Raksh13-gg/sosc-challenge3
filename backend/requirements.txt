@@ -3,7 +3,6 @@ uvicorn[standard]
 python-dotenv
 pydantic
 chromadb
-docling
 langchain
 langchain-text-splitters
 httpx

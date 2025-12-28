@@ -3,10 +3,11 @@ from fastapi.middleware.cors import CORSMiddleware
 from pydantic import BaseModel
 import asyncio
 
-from ingestion import ensure_index
-from rag_pipeline import RAGPipeline
-from cache_manager import CacheManager
-from config import GROQ_API_KEY
+# Use explicit relative imports so the package resolves when launched via uvicorn
+from .ingestion import ensure_index
+from .rag_pipeline import RAGPipeline
+from .cache_manager import CacheManager
+from .config import GROQ_API_KEY
 
 app = FastAPI(title="HR RAG Chatbot API")
 GREETINGS = {"hi", "hello", "hey", "yo", "hola"}
